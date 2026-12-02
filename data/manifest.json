@@ -1,9 +1,9 @@
 {
- "built": "2026-12-01T05:39:31+00:00",
+ "built": "2026-12-02T13:01:20+00:00",
  "quota_records": 42,
  "sha256": {
-  "creel_effort": "578daf36a8f58df4c2c4118ef332b2fa488054ff4e655bd354d369f52e9a82ab",
-  "creel_rows": "c921e8c83e153364550abf5932155c90f3c06d20effc479a0c997648f69fd340"
+  "creel_effort": "954aec35cbc390bbc5595eced1407e1162e9959c51c0da1bc119f16cfd823157",
+  "creel_rows": "e2823448e5aee6eda120e2701f4509ef611f01b2e42861ef8682292d1c5c0997"
  },
  "sources": {
   "buoy10": {
@@ -16,11 +16,11 @@
    "read_from": "https://wdfw.wa.gov/fishing/reports/creel/buoy10"
   },
   "columbia-sw": {
-   "catch_rows": 9365,
-   "effort_rows": 4204,
+   "catch_rows": 9377,
+   "effort_rows": 4213,
    "first": "2019-01-14",
    "label": "Columbia River and tributary report",
-   "last": "2026-11-09",
+   "last": "2026-11-16",
    "locations": 35,
    "read_from": "https://wdfw.wa.gov/fishing/reports/creel/southwest (weekly PDFs)"
   },
