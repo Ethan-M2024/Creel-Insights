@@ -1,9 +1,9 @@
 {
- "built": "2026-12-16T22:36:21+00:00",
+ "built": "2026-12-17T19:38:53+00:00",
  "quota_records": 42,
  "sha256": {
-  "creel_effort": "d40be1efe806e82a5bddab8be8ad804cc90c95e5e2316e5c52b47a2e1207036c",
-  "creel_rows": "7acb242361e6df5b524205aa6e2ddf23d66a37a2c1715503fa2bd575a4ca3498"
+  "creel_effort": "6a1a42e8ac4ff24f6fe29fecd9d46177898ed36732593052b58a8ce3515db2ac",
+  "creel_rows": "c10717e96d254f1b873d5d9533592f2af6790423bc1ecf78694433d1c8c9b2a5"
  },
  "sources": {
   "buoy10": {
@@ -70,11 +70,11 @@
    "read_from": "https://wdfw.wa.gov/fishing/reports/creel/puget-annual"
   },
   "willapa": {
-   "catch_rows": 331,
-   "effort_rows": 84,
+   "catch_rows": 339,
+   "effort_rows": 85,
    "first": "2018-08-01",
    "label": "Willapa Bay",
-   "last": "2026-09-21",
+   "last": "2026-09-28",
    "locations": 1,
    "read_from": "https://wdfw.wa.gov/fishing/reports/creel/willapa-bay"
   }
