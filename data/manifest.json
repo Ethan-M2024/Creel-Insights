@@ -1,9 +1,9 @@
 {
- "built": "2026-12-17T19:38:53+00:00",
+ "built": "2026-12-18T19:58:47+00:00",
  "quota_records": 42,
  "sha256": {
-  "creel_effort": "6a1a42e8ac4ff24f6fe29fecd9d46177898ed36732593052b58a8ce3515db2ac",
-  "creel_rows": "c10717e96d254f1b873d5d9533592f2af6790423bc1ecf78694433d1c8c9b2a5"
+  "creel_effort": "7c1c9e20f58cb0bb0e239624d7106c44d1ddb180be5a1129e56fa77b325153a8",
+  "creel_rows": "f2a5f00d1b104bb6477e51934ead7af72db74a2077e77e8b534dc6b9ad88ff99"
  },
  "sources": {
   "buoy10": {
@@ -61,12 +61,12 @@
    "read_from": "https://wdfw.wa.gov/fishing/reports/creel/pikeminnow (weekly PDFs)"
   },
   "puget-ramp": {
-   "catch_rows": 345513,
-   "effort_rows": 49359,
+   "catch_rows": 571900,
+   "effort_rows": 81700,
    "first": "2013-01-02",
    "label": "Puget Sound ramp creel",
-   "last": "2026-11-22",
-   "locations": 220,
+   "last": "2026-12-16",
+   "locations": 222,
    "read_from": "https://wdfw.wa.gov/fishing/reports/creel/puget-annual"
   },
   "willapa": {
